@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservas - Sabor da Terra</title>
+    <link rel="stylesheet" href="style4.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jomhuria&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <img src="img/Rectangle 1.png" class="logo">
+        <nav class="navi">
+            <ul>
+                <li><a href="home.html">HOME</a></li>          
+                <li><a href="cardapio.html">CARDÁPIO</a></li>
+                <li><a href="sobre.html">SOBRE</a></li>
+                <li><a href="reservas.html">RESERVAS</a></li>
+            </ul>
+        </nav>
+    </header>
+    <h1 class="titulo-form">Reserve sua mesa preenchendo o formulário</h1>
+    <section class="formulario">
+        <form>
+            <div class="lado">
+                <label>Nome Completo</label>
+                <input type="text" required>
+            </div>
+            <div class="lado">
+                <label>Email</label>
+                <input type="email" required>
+            </div>
+            <div class="lado">
+                <label>Telefone</label>
+                <input type="text" required>
+            </div>
+            <div class="lado">
+                <label>Ocasião Especial</label>
+                <input type="text">
+            </div>
+            <div class="lado">
+                <label>Escolha uma Data</label>
+                <input type="date" required>
+            </div>
+            <div class="lado">
+                <label>Quantidade de Pessoas</label>
+                <input type="number" min="1" required>
+            </div>
+            <label>Observações</label>
+            <textarea class="obs"></textarea>
+            <button type="submit" class="btn">RESERVAR</button>
+        </form>
+    </section>
+    <footer>
+        <div>
+            <p>📍 Bairro de Botafogo, Rio de Janeiro/RJ</p>
+            <p>☎️ (21) 0022-8922</p>
+            <p>📸 @sabordaterra</p>
+        </div>
+    </footer>
+</body>
+</html>

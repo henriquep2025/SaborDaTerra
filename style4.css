@@ -1,0 +1,155 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Raleway", sans-serif;
+  background-color: #B6D982;
+  color: #2a2a2a;
+  padding: 20px;
+  text-align: center;
+}
+
+html, body {
+  height: 100%;
+}
+
+.logo {
+  width: 160px;
+  margin: 10px auto;
+  display: block;
+}
+
+.navi ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.navi a {
+  text-decoration: none;
+  font-weight: 700;
+  color: #4A3B2B;
+  letter-spacing: 1px;
+}
+
+.titulo-form {
+  font-size: 1.4rem;
+  font-weight: 700;
+  max-width: 500px;
+  margin: 20px auto 40px auto;
+  line-height: 1.4;
+  letter-spacing: 2px;
+}
+
+.formulario {
+  background-color: #C4E89A;
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.lado {
+  width: 48%;
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+label {
+  font-weight: 700;
+  display: block;
+  margin-bottom: 8px;
+  color: #4A3B2B;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  background-color: #F0F0F0;
+}
+
+textarea.obs {
+  height: 120px;
+  margin-top: 10px;
+}
+
+.btn {
+  margin: 25px auto;
+  padding: 14px 35px;
+  background-color: #8BA042;
+  color: white;
+  font-size: 1rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  letter-spacing: 1px;
+}
+
+.btn:hover {
+  background-color: #758636;
+}
+
+footer {
+  background-color: #838C3F;
+  padding: 40px 0;
+  margin-top: 60px;
+  margin-left: -20px;
+  margin-right: -20px;
+  width: calc(100% + 40px);
+}
+
+footer div {
+  display: flex;             
+  justify-content: center;
+  gap: 40px;
+  align-items: center;
+}
+
+footer div p {
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin: 12px 0;
+}
+
+@media (max-width: 768px) {
+  .lado {
+    width: 100%;
+  }
+
+  .titulo-form {
+    max-width: 90%;
+  }
+
+  .formulario {
+    padding: 20px;
+  }
+
+    footer {
+  width: 100%;
+}
+
+  footer div {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+  }
+
+  footer div p {
+    margin: 0;
+  }
+}

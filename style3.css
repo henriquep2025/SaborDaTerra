@@ -1,0 +1,325 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Jomhuria', serif;
+}
+
+body {
+    background-color: #B6D982; 
+    color: #4A3B2A;
+    font-size: 22px;
+}
+
+.logo-container img {
+    width: 200px;
+    height: auto;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: #4A3B2A;
+    font-size: 2.8rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+nav a:hover, nav a.active {
+    text-decoration: underline;
+    text-decoration-thickness: 3px;
+}
+
+main {
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 4.5rem;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #4A3B2A;
+    line-height: 0.8;
+}
+
+.category-section {
+    margin-bottom: 60px;
+}
+
+.items-container {
+    display: flex;
+    justify-content: center;
+    gap: 50px; 
+    flex-wrap: wrap;
+}
+
+.item-card {
+    background-color: #F3E5AB; 
+    width: 290px;
+    padding: 30px 20px;
+    border-radius: 25px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.item-card img {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+    margin-bottom: 15px;
+    box-shadow: 0 0 0 4px #D88E44;
+}
+
+.item-card h3 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 0.9;
+}
+
+.price {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #4A3B2A;
+    margin-top: 5px;
+    line-height: 1;
+}
+
+.philosophy-section {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.text-content {
+    max-width: 800px;
+    margin: 0 auto 30px auto;
+}
+
+.text-content p {
+    font-size: 2rem;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.restaurant-image-container img {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 10px;
+    border: 4px solid #4A3B2A;
+}
+
+.chefs-grid {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.chef-card {
+    width: 350px;
+    text-align: center;
+}
+
+.chef-card img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-bottom: 15px;
+    border: 3px solid #F3E5AB;
+}
+
+.chef-card h3 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    color: #4A3B2A;
+    line-height: 0.8;
+}
+
+.chef-card p {
+    font-size: 1.8rem;
+    line-height: 1;
+}
+
+.reservation-section {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #F3E5AB;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+    line-height: 1;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    font-size: 1.8rem;
+    border: 2px solid #D88E44;
+    border-radius: 10px;
+    background-color: #FFF;
+    font-family: 'Jomhuria', serif;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background-color: #D88E44;
+    color: #FFF;
+    border: none;
+    border-radius: 10px;
+    font-size: 2.5rem;
+    cursor: pointer;
+    line-height: 1;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #c06922;
+}
+
+footer {
+  background-color: #838C3F;
+  padding: 40px 0;
+  margin-top: 60px;
+  width: 100%;
+}
+
+footer div {
+  display: flex;             
+  justify-content: center;
+  gap: 40px;
+  align-items: center;
+}
+
+footer div p {
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin: 12px 0;
+}
+
+@media (max-width: 850px) {
+    header {
+        padding: 15px;
+    }
+
+    .logo-container img {
+        width: 160px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px 20px;
+        padding: 0 10px;
+        width: 100%;
+    }
+
+    nav a {
+        font-size: 1.8rem;
+        display: inline-block;
+    }
+
+    h2 {
+        font-size: 3rem;
+    }
+
+    .items-container {
+        gap: 30px;
+    }
+    
+    .item-card {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .text-content p {
+        font-size: 1.6rem;
+        text-align: justify;
+        padding: 0 10px;
+    }
+
+    .restaurant-image-container img {
+        max-width: 100%;
+        border-width: 3px;
+    }
+
+    .chefs-grid {
+        flex-direction: column;
+        align-items: center;
+        gap: 50px;
+    }
+
+    .chef-card {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .chef-card img {
+        width: 200px;
+        height: 200px;
+    }
+
+    .reservation-section {
+        width: 100%;
+        padding: 20px;
+    }
+
+    label {
+        font-size: 2rem;
+    }
+
+    input, select {
+        font-size: 1.5rem;
+    }
+
+    button {
+        font-size: 2.2rem;
+    }
+
+   footer {
+  width: 100%;
+}
+
+  footer div {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+  }
+
+  footer div p {
+    margin: 0;
+  }
+}
