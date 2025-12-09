@@ -2,15 +2,17 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: 'Jomhuria', serif;
 }
 
 body {
-  font-family: "Raleway", sans-serif;
   background-color: #B6D982;
   color: #2a2a2a;
   padding: 20px;
   text-align: center;
+  font-size: 30px;
 }
+
 
 html, body {
   height: 100%;
@@ -35,10 +37,11 @@ html, body {
   font-weight: 700;
   color: #4A3B2B;
   letter-spacing: 1px;
+  font-size: 2.4rem;
 }
 
 .titulo-form {
-  font-size: 1.4rem;
+  font-size: 2rem;
   font-weight: 700;
   max-width: 500px;
   margin: 20px auto 40px auto;
@@ -92,7 +95,7 @@ textarea.obs {
   padding: 14px 35px;
   background-color: #8BA042;
   color: white;
-  font-size: 1rem;
+  font-size: 2rem;
   font-weight: 700;
   border: none;
   border-radius: 12px;
@@ -114,7 +117,7 @@ footer {
 }
 
 footer div {
-  display: flex;             
+  display: flex;
   justify-content: center;
   gap: 40px;
   align-items: center;
@@ -139,9 +142,9 @@ footer div p {
     padding: 20px;
   }
 
-    footer {
-  width: 100%;
-}
+  footer {
+    width: 100%;
+  }
 
   footer div {
     display: flex;

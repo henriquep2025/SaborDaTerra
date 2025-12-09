@@ -2,14 +2,15 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: 'Jomhuria', serif;
 }
 
 body {
-  font-family: "Raleway", sans-serif;
   background-color: #B6D982;
   color: #2a2a2a;
   padding: 20px;
   text-align: center;
+  font-size: 30px;
 }
 
 html, body {
@@ -40,14 +41,15 @@ html, body {
   text-decoration: none;
   font-weight: 600;
   color: #4A3B2B;
+  font-size: 2.4rem;
 }
 
 h1 {
-  font-size: 1.2rem;
   font-weight: 700;
   line-height: 1.4;
   margin: 0 auto 30px auto;
   max-width: 320px;
+  font-size: 2rem; 
 }
 
 .nachos,
@@ -60,9 +62,9 @@ h1 {
 
 h2 {
   margin-top: 40px;
-  font-size: 1.1rem;
+  font-size: 4rem;
   letter-spacing: 2px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .joao,
@@ -96,7 +98,7 @@ footer {
 }
 
 footer div {
-  display: flex;             
+  display: flex;
   justify-content: center;
   gap: 40px;
   align-items: center;
@@ -125,8 +127,9 @@ footer div p {
 
   h1 {
     max-width: 900px;
-    font-size: 1.6rem;
+    font-size: 3rem; 
     margin-bottom: 40px;
+    text-align: center;
   }
 
   .nachos,
