@@ -43,11 +43,6 @@ nav a {
     white-space: nowrap;
 }
 
-nav a:hover, nav a.active {
-    text-decoration: underline;
-    text-decoration-thickness: 3px;
-}
-
 main {
     max-width: 950px;
     margin: 0 auto;
